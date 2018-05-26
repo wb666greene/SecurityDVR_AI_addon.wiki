@@ -1,4 +1,4 @@
-# **AI Host** software installation and setup
+# **AI Host** Software Installation and Setup
 
 1. Setup a Raspberry Pi3 (B+ preferred) following the instructions here:
 
