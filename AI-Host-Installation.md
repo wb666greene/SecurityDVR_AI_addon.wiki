@@ -13,7 +13,7 @@ The large window top right is the last positive detection from the AI.
 
 If you look carefully you will see the live image is not image in small window, this is because only "motion" images are sent to the AI for processing and MotioneyeOS has a very good video motion detection system, especially when used indoors.  This greatly reduces the load on the AI subsystem letting one Movidius handle multiple cameras.
 
-I've also run the demo system with two MotioneyeOS cameras, and my "real" system handles snapshots from nine FLIR/Lorex cameras.  One "trick" is that the nod-red ftp server flow and MQTT transfer of the image to the AI python script automatically interleaves and buffers the frames to be analyzed.
+I've also run the demo system with two MotioneyeOS cameras, and my "real" system handles snapshots from nine FLIR/Lorex cameras.  One "trick" is that the node-red ftp server flow and MQTT transfer of the images to the AI python script automatically interleaves and buffers the frames to be analyzed.
 
 
 # **AI Host** Software Installation
