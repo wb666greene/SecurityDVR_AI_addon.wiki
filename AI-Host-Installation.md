@@ -1,8 +1,11 @@
 # The Demo System:
+
 ![Demo System](https://github.com/wb666greene/SecurityDVR_AI_addon/blob/master/IMG_20180530_083742251.jpg)
 
-#Cellphone photo of system running on Pi3 AI Host:
+# Cellphone photo of system running on Pi3 AI Host:
+
 ![Running Demo](https://github.com/wb666greene/SecurityDVR_AI_addon/blob/master/IMG_20180530_083621055_BURST000_COVER.jpg)
+
 The 300x300 window in the top left of the screen is the last image sent to the AI for processing.  It is a resized version of the most recent snapshot from MotioneyeOS via ftp.
 
 The window below it is the MotioneyeOS live monitor shown in a Browser window.
