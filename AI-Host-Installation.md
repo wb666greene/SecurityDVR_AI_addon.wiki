@@ -1,4 +1,21 @@
+# The Demo System:
+![Demo System](https://github.com/wb666greene/SecurityDVR_AI_addon/blob/master/IMG_20180530_083742251.jpg)
+
+#Cellphone photo of system running on Pi3 AI Host:
+![Running Demo](https://github.com/wb666greene/SecurityDVR_AI_addon/blob/master/IMG_20180530_083621055_BURST000_COVER.jpg)
+The 300x300 window in the top left of the screen is the last image sent to the AI for processing.  It is a resized version of the most recent snapshot from MotioneyeOS via ftp.
+
+The window below it is the MotioneyeOS live monitor shown in a Browser window.
+The large window top right is the last positive detection from the AI.
+
+If you look carefully you will see the live image is not image in small window, this is because only "motion" images are sent to the AI for processing and MotioneyeOS has a very good video motion detection system, especially when used indoors.  This greatly reduces the load on the AI subsystem letting one Movidius handle multiple cameras.
+
+I've also run the demo system with two MotioneyeOS cameras, and my "real" system handles snapshots from nine FLIR/Lorex cameras.  One "trick" is that the nod-red ftp server flow and MQTT transfer of the image to the AI python script automatically interleaves and buffers the frames to be analyzed.
+
+
 # **AI Host** Software Installation
+
+**Sorry, below this point is awful and probably useless at the moment, I'm struggling with the gitub formatting.**
 
 1. Setup a Raspberry Pi3 (B+ preferred) with a Movidius Neural Compute Stick following these [instructions](https://www.pyimagesearch.com/2018/02/12/getting-started-with-the-intel-movidius-neural-compute-stick/).
 
